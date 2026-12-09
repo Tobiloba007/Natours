@@ -1,0 +1,37 @@
+0 verbose cli /Users/mac/.nvm/versions/node/v24.12.0/bin/node /Users/mac/.nvm/versions/node/v24.12.0/bin/npm
+1 info using npm@11.19.1
+2 info using node@v24.12.0
+3 silly config load:file:/Users/mac/.nvm/versions/node/v24.12.0/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/mac/Documents/personal/node-tutorial/complete-node-bootcamp-master/4-natours/.npmrc
+5 silly config load:file:/Users/mac/.npmrc
+6 silly config load:file:/Users/mac/.nvm/versions/node/v24.12.0/etc/npmrc
+7 verbose title npm outdated
+8 verbose argv "outdated" "--json"
+9 verbose logfile logs-max:10 dir:/Users/mac/Documents/personal/node-tutorial/complete-node-bootcamp-master/4-natours/npm-cache/_logs/2026-12-09T08_17_20_124Z-
+10 verbose logfile /Users/mac/Documents/personal/node-tutorial/complete-node-bootcamp-master/4-natours/npm-cache/_logs/2026-12-09T08_17_20_124Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly packumentCache heap:2348810240 maxSize:587202560 maxEntrySize:293601280
+13 silly logfile done cleaning log files
+14 http fetch GET 200 https://registry.npmjs.org/express 2180ms (cache revalidated)
+15 http fetch GET 200 https://registry.npmjs.org/eslint-plugin-jsx-a11y 2195ms (cache revalidated)
+16 http fetch GET 200 https://registry.npmjs.org/express-rate-limit 2187ms (cache revalidated)
+17 http fetch GET 200 https://registry.npmjs.org/morgan 2368ms (cache revalidated)
+18 http fetch GET 200 https://registry.npmjs.org/hpp 2373ms (cache revalidated)
+19 http fetch GET 200 https://registry.npmjs.org/slugify 2423ms (cache revalidated)
+20 http fetch GET 200 https://registry.npmjs.org/dotenv 2459ms (cache revalidated)
+21 http fetch GET 200 https://registry.npmjs.org/validator 2506ms (cache revalidated)
+22 http fetch GET 200 https://registry.npmjs.org/jsonwebtoken 2524ms (cache revalidated)
+23 http fetch GET 200 https://registry.npmjs.org/pug 2527ms (cache miss)
+24 http fetch GET 200 https://registry.npmjs.org/nodemailer 2689ms (cache updated)
+25 http fetch GET 200 https://registry.npmjs.org/bcryptjs 3087ms (cache revalidated)
+26 http fetch GET 200 https://registry.npmjs.org/xss-clean 3074ms (cache revalidated)
+27 http fetch GET 200 https://registry.npmjs.org/ndb 3073ms (cache revalidated)
+28 http fetch GET 200 https://registry.npmjs.org/helmet 3343ms (cache updated)
+29 http fetch GET 200 https://registry.npmjs.org/express-mongo-sanitize 3403ms (cache revalidated)
+30 http fetch GET 200 https://registry.npmjs.org/mongoose 3721ms (cache updated)
+31 verbose cwd /Users/mac/Documents/personal/node-tutorial/complete-node-bootcamp-master/4-natours
+32 verbose os Darwin 22.6.0
+33 verbose node v24.12.0
+34 verbose npm  v11.19.1
+35 verbose exit 1
+36 verbose code 1
